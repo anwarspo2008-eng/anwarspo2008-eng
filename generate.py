@@ -7,7 +7,7 @@ Preview fake:  python generate.py --mock
 import os, sys, json, random, html, datetime as dt, urllib.request
 
 # ───────────────────────── EDIT THIS ─────────────────────────
-USERNAME = os.environ.get("GH_USER", "anwarspo2008-eng")
+USERNAME = os.environ.get("GH_USER", "h-anwaarr")
 NAME     = "Anwar"
 INFO = [
     ("Role",     "Dev student | Apps dev"),
