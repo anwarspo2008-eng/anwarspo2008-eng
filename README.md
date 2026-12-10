@@ -31,5 +31,5 @@
 
 <div align="center">
   <img src="assets/loading.svg" alt="future is loading" width="460" /><br>
-  <sub><!-- LOC-START -->0<!-- LOC-END --></sub>
+  <sub><!-- LOC-START -->13,989<!-- LOC-END --></sub>
 </div>
