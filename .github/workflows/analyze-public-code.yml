@@ -56,7 +56,7 @@ jobs:
           if start not in content or end not in content:
               raise RuntimeError("Missing <!-- LOC-START --> or <!-- LOC-END --> in README.md")
 
-          new_text = f"{start}\nTotal lines of code: {total:,}\n{end}"
+          new_text = f"{start}{total:,}{end}"
           before, rest = content.split(start, 1)
           _, after = rest.split(end, 1)
 
